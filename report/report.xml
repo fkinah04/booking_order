@@ -1,0 +1,12 @@
+<odoo>
+    <record id="action_print_report_card" model="ir.actions.report">
+        <field name="name">PDF Quote</field>
+        <field name="model">work.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">bookingOrder.report_work_order</field>
+        <field name="report_file">bookingOrder.report_work_order</field>
+        <field name="print_report_name">'Report Work Order_' + object.name</field>
+        <field name="binding_model_id" ref="model_work_order"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>

@@ -1,0 +1,14 @@
+<odoo>
+    <record id="seq_service_team" model="ir.sequence">
+        <field name="name">Service Team</field>
+        <field name="code">service.team</field>
+        <field name="prefix">ST</field>
+        <field name="padding">2</field>
+    </record>
+      <record id="seq_service_team" model="ir.sequence">
+        <field name="name">Work Order</field>
+        <field name="code">work.order</field>
+        <field name="prefix">WT</field>
+        <field name="padding">4</field>
+    </record>
+</odoo>
